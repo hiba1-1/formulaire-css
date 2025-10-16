@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .label-one{
+            margin-left: 35px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            text-transform: capitalize;
+        }
+        fieldset{
+            background-color: rgb(234, 253, 235);
+            padding: 10px;
+            width: 50px;
+            list-style-type: none;
+            margin-top: 7px;
+        
+        }
+        .input-one{
+            background-color: rgb(228, 243, 243);
+            margin-bottom: 10px;
+            margin-right: 5px;
+            margin-left:  20px;
+        }
+        .input-two{
+            margin-left: 3px;
+            background-color: rgb(228, 243, 243);
+            margin-bottom: 10px;
+        }
+        .input-three{
+            margin-left: 26px;
+            background-color: rgb(228, 243, 243);
+            margin-bottom: 10px;
+        }
+        .input-four{
+            margin-left: 7px;
+            background-color: rgb(228, 243, 243);
+            margin-bottom: 10px;
+        }
+        .input-five{
+            margin-left: 24px;
+            margin-bottom: 10px;
+        }
+        .input-sixe{
+            margin-bottom: 10px;
+            margin-left: 23px;
+        }
+        .input-seven{
+            margin-bottom: 10px;
+            margin-left: 42px;
+        }
+        .input-eight{
+            margin-bottom: 10px;
+            margin-left: 25px;
+        }
+        .label-two{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .input-nine{
+            margin-block-end: 5px;
+            margin-top: 6px;
+            margin-left: 180px;
+
+
+        }
+        textarea{
+            background-color: rgb(228, 243, 243);
+            margin-top: 10px;
+            margin-bottom: 5px;
+            padding: 5px 5px;
+        }
+
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label class="label-one" for="votre profil">votre profil:</label>
+        <fieldset>
+            <label for="nom">Nom</label>
+            <input class="input-one" type="text" id="nom"><br>
+            <label for="prenom">Prenom</label>
+            <input class="input-two" type="text" id="prenom"><br>
+            <label for="age">Age</label>
+            <input class="input-three" type="number" id="age"><br>
+            <label for="html">HTML</label>
+            <input class="input-four" type="checkbox" id="html"><br>
+            <label for="css">CSS</label>
+            <input class="input-five" type="checkbox" id="css"><br>
+            <label for="php">PHP</label>
+            <input class="input-sixe"  type="checkbox" id="php"><br>
+            <label for="c">C</label>
+            <input  class="input-seven" type="checkbox" id="c"><br> 
+            <label for="java">Java</label>
+            <input class="input-eight" type="checkbox" id="java"><br>
+            <label class="label-two" for="votre message">Votre message:</label><br>
+            <textarea id="votre message" rows="10" cols="30"></textarea><br>
+            <select>
+                <option>débutant</option>
+                <option>confirmé</option>
+                <option>expert</option>
+            </select><br>
+            <input class="input-nine" type="submit" value="Envoyer">
+
+
+        </fieldset>
+    </form>
+</body>
+</html>
